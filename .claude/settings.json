@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(sf:*)",
+      "Bash(git:*)",
+      "Bash(gh:*)",
+      "Bash(jq:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(./scripts/release-check.sh:*)",
+      "mcp__salesforce",
+      "mcp__atlassian",
+      "mcp__gearset"
+    ],
+    "deny": [
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(sf org delete:*)",
+      "Bash(./scripts/reset-git.sh:*)",
+      "Bash(./scripts/reset-org.sh:*)",
+      "Bash(./scripts/prepare-start.sh:*)",
+      "Bash(bash scripts/reset-git.sh:*)",
+      "Bash(bash scripts/reset-org.sh:*)",
+      "Bash(bash scripts/prepare-start.sh:*)",
+      "Bash(bash ./scripts/reset-git.sh:*)",
+      "Bash(bash ./scripts/reset-org.sh:*)",
+      "Bash(bash ./scripts/prepare-start.sh:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true
+}

@@ -1,0 +1,6 @@
+# Keep every text file with Unix (LF) line endings on Mac and Windows.
+# Scripts with Windows (CRLF) line endings fail in bash with "\r: command not found".
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.zip binary

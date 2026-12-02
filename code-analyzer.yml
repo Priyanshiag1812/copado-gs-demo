@@ -1,0 +1,6 @@
+# Salesforce Code Analyzer settings for this project.
+# The flow engine (checks Salesforce Flows) needs Python. This project has no Flows,
+# so the engine is switched off. Same setting on every computer and on GitHub.
+engines:
+  flow:
+    disable_engine: true
