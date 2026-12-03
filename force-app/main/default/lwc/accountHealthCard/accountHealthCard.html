@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Account Health" icon-name="standard:account">
+        <lightning-button slot="actions" label="Recalculate" onclick={handleRecalculate} disabled={isLoading}></lightning-button>
+        <div class="slds-p-horizontal_medium">
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Calculating" size="small"></lightning-spinner>
+            </template>
+            <p class="slds-text-heading_large">{scoreLabel}</p>
+            <span class={badgeClass}>{status}</span>
+            <template lwc:if={lastCalculated}>
+                <p class="slds-text-body_small slds-m-top_x-small">
+                    Last calculated:
+                    <lightning-formatted-date-time value={lastCalculated} year="numeric" month="short" day="2-digit" hour="2-digit" minute="2-digit"></lightning-formatted-date-time>
+                </p>
+            </template>
+        </div>
+    </lightning-card>
+</template>
