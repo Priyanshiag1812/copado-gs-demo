@@ -1,0 +1,45 @@
+<template>
+    <lightning-card title="Account Health" icon-name="standard:account">
+        <lightning-button
+            slot="actions"
+            label="Recalculate"
+            onclick={handleRecalculate}
+            disabled={isLoading}
+        ></lightning-button>
+
+        <div class="slds-var-p-horizontal_medium">
+            <template lwc:if={isLoading}>
+                <lightning-spinner alternative-text="Recalculating" size="small"></lightning-spinner>
+            </template>
+
+            <template lwc:if={errorMessage}>
+                <p class="slds-text-color_error slds-var-m-bottom_small">{errorMessage}</p>
+            </template>
+
+            <div class="slds-grid slds-grid_vertical-align-center slds-var-m-bottom_small">
+                <div class="slds-col slds-grow-none slds-var-m-right_medium">
+                    <p class="slds-text-title">Health Score</p>
+                    <p class="slds-text-heading_large">{displayScore}</p>
+                </div>
+                <div class="slds-col">
+                    <span class={statusClass}>{status}</span>
+                </div>
+            </div>
+
+            <p class="slds-text-body_small slds-text-color_weak">
+                Last calculated:
+                <template lwc:if={lastCalculated}>
+                    <lightning-formatted-date-time
+                        value={lastCalculated}
+                        year="numeric"
+                        month="short"
+                        day="numeric"
+                        hour="2-digit"
+                        minute="2-digit"
+                    ></lightning-formatted-date-time>
+                </template>
+                <template lwc:else>Never</template>
+            </p>
+        </div>
+    </lightning-card>
+</template>
