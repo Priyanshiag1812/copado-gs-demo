@@ -17,4 +17,9 @@
     </fieldPermissions>
     <hasActivationRequired>false</hasActivationRequired>
     <label>Account Health User</label>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Account.Health_Notes__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
 </PermissionSet>
