@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Health_Score__c</fullName>
+    <description>Account health score from 0 to 100. Calculated by AccountHealthService.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>100 = healthy. Minus 10 per open case (max 50), minus 20 if no Closed Won opportunity in the last 365 days.</inlineHelpText>
+    <label>Health Score</label>
+    <precision>3</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>
